@@ -1,0 +1,78 @@
+body {
+  background: #007fc7;
+}
+
+#container {
+  background: #fff;
+  width: 800px;
+  height: 100%;
+  margin: 10px auto;
+  padding: 10px;
+  position: relative; /*utiliza quando uma classe for absolut, o container deve ter position relative*/
+}
+
+p {
+  width: 300px;
+}
+
+.static {
+  /*por padrão*/
+  position: static;
+}
+
+.relative {
+  border: 1px solid red;
+  position: relative;
+  /*top, right, bottom, left*/
+  top: -130px;
+  left: 400px;
+}
+
+.absolute {
+  background: #f2f2f2;
+  border: 1px solid green;
+  position: absolute;
+  /*top, right, bottom, left*/
+  top: 1000px;
+  left: 400px;
+}
+
+.fixed {
+  border: 1px solid blue;
+  background: #f2f2f2;
+  position: fixed;
+  /*top, right, bottom, left*/
+  bottom: 0px;
+  right: 400px;
+}
+
+.conteudo1 {
+  border: 1px solid red;
+  background: orange;
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  z-index: 1; /*para definir a ordem de sobreposição, quanto maior o número, mais em cima fica*/
+}
+
+.conteudo2 {
+  border: 1px solid red;
+  background: green;
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 1780px;
+  left: 80px;
+  z-index: 0; /*este ficará atras do conteudo1*/
+}
+
+.conteudo3 {
+  border: 1px solid red;
+  background: yellow;
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 1880px;
+  left: 160px;
+  z-index: 1;
+}
